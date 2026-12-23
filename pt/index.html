@@ -113,9 +113,11 @@ a{color:var(--acc)}
 .lang a{color:#cbd5e1;text-decoration:none;font-size:14px;padding:6px 12px;border-radius:99px;border:1px solid #334155}
 .lang a[aria-current]{background:#f59e0b;color:#111827;border-color:#f59e0b;font-weight:600}
 @media (max-width:520px){.bar{grid-template-columns:110px 1fr 40px}.btn.ghost{margin-left:0}.acts .btn{flex:1 1 100%;justify-content:center}.frame{height:60vh}}
+.wip{position:sticky;top:0;z-index:50;background:#f59e0b;color:#111827;text-align:center;font:700 14px/1 Inter,system-ui,sans-serif;padding:9px 12px;letter-spacing:.02em}
 </style>
 </head>
 <body>
+<div class="wip" role="status">🚧 Work in progress</div>
 <header><div class="wrap">
 <nav class="lang" aria-label="Idioma"><a href="/" hreflang="es" lang="es" onclick="localStorage.setItem('lang','es')">Español</a><a href="/en/" hreflang="en" lang="en" onclick="localStorage.setItem('lang','en')">English</a><a href="/pt/" hreflang="pt" lang="pt" aria-current="page" onclick="localStorage.setItem('lang','pt')">Português</a></nav>
 <h1>Família Guaiquirian</h1>
