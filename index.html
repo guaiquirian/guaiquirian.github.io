@@ -83,8 +83,16 @@ h1{font-size:clamp(36px,7vw,60px);font-weight:800}
 h2{font-size:clamp(26px,4vw,34px);font-weight:600}
 h3{font-size:20px;font-weight:600;margin-bottom:4px}
 .wrap{max-width:860px;margin:0 auto;padding:0 20px}
-header{background:radial-gradient(900px 300px at 15% 0%,#78350f66,transparent),linear-gradient(180deg,#0b1220,#111827);color:#fff;padding:64px 0 56px}
-header p{color:#cbd5e1;max-width:62ch;font-size:19px;margin:0}
+header{background:radial-gradient(900px 300px at 15% 0%,#78350f66,transparent),linear-gradient(180deg,#0b1220,#111827);color:#fff;padding:20px 0 22px}
+header p{color:#cbd5e1;max-width:62ch;font-size:18px;margin:0}
+.tree{background:#111827;color:#fff;padding:0 0 28px}
+.tree .wrap{max-width:1240px}
+.frame{display:block;width:100%;height:min(68vh,640px);border:0;border-radius:16px;background:#0b1220}
+.hint{color:#cbd5e1;font-size:15px;margin:10px 0 0}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.acts .btn{margin:0;min-height:48px;display:inline-flex;align-items:center}
+.acts .btn.ghost{margin:0}
+#unete .btn{margin-top:8px;font-size:18px}
 .btn{display:inline-block;margin-top:24px;padding:12px 22px;border-radius:99px;background:#f59e0b;color:#111827;font-weight:600;text-decoration:none}
 .btn.ghost{background:transparent;color:#fff;border:1px solid #64748b;margin-left:8px}
 section{padding:48px 0;border-bottom:1px solid var(--line)}
@@ -99,22 +107,27 @@ dl dt{font-weight:600;margin-top:16px}
 dl dd{margin:4px 0 0}
 footer{padding:32px 0;color:var(--mut);font-size:14px}
 a{color:var(--acc)}
-.lang{display:flex;gap:6px;justify-content:flex-end;margin-bottom:28px}
+.lang{display:flex;gap:6px;justify-content:flex-end;margin-bottom:12px}
 .lang a{color:#cbd5e1;text-decoration:none;font-size:14px;padding:6px 12px;border-radius:99px;border:1px solid #334155}
 .lang a[aria-current]{background:#f59e0b;color:#111827;border-color:#f59e0b;font-weight:600}
-@media (max-width:520px){.bar{grid-template-columns:110px 1fr 40px}.btn.ghost{margin-left:0}}
+@media (max-width:520px){.bar{grid-template-columns:110px 1fr 40px}.btn.ghost{margin-left:0}.acts .btn{flex:1 1 100%;justify-content:center}.frame{height:60vh}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
 <nav class="lang" aria-label="Idioma"><a href="/" hreflang="es" lang="es" aria-current="page" onclick="localStorage.setItem('lang','es')">Español</a><a href="/en/" hreflang="en" lang="en" onclick="localStorage.setItem('lang','en')">English</a><a href="/pt/" hreflang="pt" lang="pt" onclick="localStorage.setItem('lang','pt')">Português</a></nav>
-<h1>Guaiquirian</h1>
-<p>Origen del apellido, dónde vive hoy la familia y el árbol Guaiquirian que estamos armando entre todos. Si llevas el apellido, eres parte de esta historia.</p>
-<a class="btn" href="#unete">Soy Guaiquirian</a><a class="btn ghost" href="https://luisgcode.github.io/arbol/">Ver el árbol</a>
+<h1>Familia Guaiquirian</h1>
+<p>Este es nuestro árbol. Si llevas el apellido, eres parte de esta historia.</p>
 </div></header>
 
+<div class="tree" id="arbol"><div class="wrap">
+<iframe class="frame" src="https://luisgcode.github.io/arbol/?solo=arbol" title="Árbol de la familia Guaiquirian" loading="eager"></iframe>
+<p class="hint">Toca a una persona para ver quién es. Arrastra para moverte y usa + y − para acercar.</p>
+<div class="acts"><a class="btn" href="#unete">Soy Guaiquirian: quiero estar en el árbol</a><a class="btn ghost" href="https://luisgcode.github.io/arbol/?solo=arbol" target="_blank" rel="noopener">Ver el árbol en grande</a><a class="btn ghost" href="#historia">Conoce la historia ↓</a></div>
+</div></div>
+
 <main>
-<section><div class="wrap">
+<section id="historia"><div class="wrap">
 <h2>Un apellido raro y con raíces en el oriente de Venezuela</h2>
 <p>Guaiquirian es un apellido poco común. Casi todos los que lo llevan vienen de Anzoátegui (Barcelona, Puerto La Cruz, Guanta), de Sucre o de la isla de Margarita. Por eso es muy probable que todos los Guaiquirian seamos parientes, aunque no nos conozcamos.</p>
 <p>Este proyecto empezó en diciembre de 2026 para armar el árbol de sangre de la familia, encontrar a quienes llevan el apellido y ver cómo ha seguido en el tiempo.</p>
@@ -151,7 +164,8 @@ a{color:var(--acc)}
 <section id="unete"><div class="wrap">
 <h2>¿Te apellidas Guaiquirian? Súmate al árbol</h2>
 <p>Escríbenos con tu nombre, el de tus padres y abuelos, y de dónde son. Con eso buscamos dónde conectas. Si tienes fotos viejas o papeles de la familia, mejor todavía.</p>
-<p><!-- CONTACTO: falta el canal que elija Luis --></p>
+<p><a class="btn" href="mailto:luisgcode@gmail.com?subject=Soy%20Guaiquirian&body=Hola%20Luis%2C%20me%20llamo%20...%0AMis%20padres%3A%20...%0AMis%20abuelos%3A%20...%0ASomos%20de%3A%20...">Escríbenos a luisgcode@gmail.com</a></p>
+<p class="mut">Si el botón no abre tu correo, copia la dirección: <b>luisgcode@gmail.com</b></p>
 </div></section>
 
 <section><div class="wrap">
@@ -160,7 +174,7 @@ a{color:var(--acc)}
 <dt>¿Todos los Guaiquirian son familia?</dt>
 <dd>Es muy probable. El apellido es raro y casi todo sale de la misma zona de Venezuela. El árbol sirve justo para comprobarlo.</dd>
 <dt>¿Dónde está el árbol familiar Guaiquirian?</dt>
-<dd>En <a href="https://luisgcode.github.io/arbol/">el árbol interactivo</a>, con fotos de la familia confirmada.</dd>
+<dd>Al <a href="#arbol">inicio de esta página</a>, con fotos de la familia confirmada.</dd>
 <dt>¿Qué hacen con mis datos?</dt>
 <dd>Solo anotamos lo que nos cuentes y quieras compartir. De quien no es familia confirmada no guardamos fotos.</dd>
 </dl>
