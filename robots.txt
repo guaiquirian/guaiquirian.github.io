@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guaiquirian.github.io/sitemap.xml
